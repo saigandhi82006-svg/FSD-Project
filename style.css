@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Utilities */
+.hidden-element { display: none !important; }
+.hidden-form { display: none; }
+.active-form { display: block; }
+.app-page { display: none; padding: 20px; }
+.active-page { display: block; }
+
+/* Auth Section */
+#auth-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222;
+}
+
+.auth-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 350px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-toggle {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.auth-toggle button {
+    background: none;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #777;
+}
+
+.auth-toggle button.active {
+    color: #e53935;
+    border-bottom: 2px solid #e53935;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 10px;
+    background: #e53935;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+/* Navigation */
+#main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 15px 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.nav-links li:hover {
+    background: #444;
+    border-radius: 4px;
+}
+
+.profile-icon {
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* Home Section */
+.animation-placeholder {
+    height: 400px;
+    border: 3px dashed #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #777;
+    background: #fff;
+    border-radius: 8px;
+}
+
+/* Workout Section */
+.workout-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+}
+
+.workout-log {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.log-grid {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.log-grid th, .log-grid td {
+    border: 1px solid #eee;
+    padding: 10px;
+    text-align: left;
+}
+
+.anime-model-placeholder {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.stick-figure { font-size: 5em; }
+
+/* Diet Section */
+.diet-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.calorie-circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: conic-gradient(#e53935 74%, #eee 0); /* Example: 74% filled */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 30px auto;
+}
+
+.inner-circle {
+    width: 160px;
+    height: 160px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.consumed-list ul {
+    list-style-type: none;
+    margin-top: 10px;
+}
+
+.consumed-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Store Section */
+.store-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+    width: 200px;
+}
+
+.product-img {
+    height: 100px;
+    background: #eee;
+    border: 2px solid #ccc;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #666;
+}
+
+.price {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeFit - Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="auth-section" class="active-section">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1>BEFIT ☠️</h1>
+                <div class="auth-toggle">
+                    <button id="btn-show-login" class="active">Login</button>
+                    <button id="btn-show-register">Register</button>
+                </div>
+            </div>
+
+            <form id="form-login" class="auth-form active-form">
+                <div class="input-group">
+                    <label>Username:</label>
+                    <input type="text" placeholder="Enter username" required>
+                </div>
+                <div class="input-group">
+                    <label>Password:</label>
+                    <input type="password" placeholder="Enter password" required>
+                </div>
+                <button type="button" class="primary-btn" onclick="login()">Access</button>
+            </form>
+
+            <form id="form-register" class="auth-form hidden-form">
+                <div class="input-group">
+                    <label>Name:</label>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <label>Height (cm):</label>
+                    <input type="number" placeholder="e.g., 180" required>
+                </div>
+                <div class="input-group">
+                    <label>Weight (kg):</label>
+                    <input type="number" placeholder="e.g., 75" required>
+                </div>
+                <button type="button" class="primary-btn" onclick="login()">Create Account</button>
+            </form>
+        </div>
+    </section>
+
+    <nav id="main-nav" class="hidden-element">
+        <ul class="nav-links">
+            <li onclick="navigateTo('home-section')">Home</li>
+            <li onclick="navigateTo('workout-section')">Workout</li>
+            <li onclick="navigateTo('diet-section')">Diet</li>
+            <li onclick="navigateTo('store-section')">Supplement Store</li>
+        </ul>
+        <div class="profile-icon">👤</div>
+    </nav>
+
+    <main id="app-content" class="hidden-element">
+        
+        <section id="home-section" class="app-page active-page">
+            <div class="animation-placeholder">
+                <p>[ Animation Placeholder ]</p>
+                <h3>Fat turning into Fit animation goes here</h3>
+            </div>
+        </section>
+
+        <section id="workout-section" class="app-page">
+            <div class="workout-layout">
+                <div class="workout-log">
+                    <h3>Workout Log</h3>
+                    <table class="log-grid">
+                        <tr><th>Day</th><th>Focus</th></tr>
+                        <tr><td>Mon</td><td>Chest</td></tr>
+                        <tr><td>Tue</td><td>Back</td></tr>
+                        <tr><td>Wed</td><td>Legs</td></tr>
+                        <tr><td>Thu</td><td>Arms</td></tr>
+                        <tr><td>Fri</td><td>Shoulders</td></tr>
+                    </table>
+                </div>
+                <div class="anime-model-placeholder">
+                    <p>[ Muscular Anime Model Image goes here ]</p>
+                    <div class="stick-figure">🧍‍♂️💪</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diet-section" class="app-page">
+            <div class="diet-container">
+                <div class="calorie-circle">
+                    <div class="inner-circle">
+                        <span>Total Calories</span>
+                        <h2>1850 / 2500</h2>
+                    </div>
+                </div>
+                <div class="consumed-list">
+                    <h3>Consumed:</h3>
+                    <ul>
+                        <li>Rice: 100g &rarr; 220 calories</li>
+                        <li>Chicken Breast: 200g &rarr; 330 calories</li>
+                        <li>Eggs: 3 whole &rarr; 210 calories</li>
+                        <li><em>etc...</em></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="store-section" class="app-page">
+            <div class="store-grid">
+                <div class="product-card">
+                    <h4>Whey Protein</h4>
+                    <div class="product-img">MB Tub</div>
+                    <p class="price">₹3,999/-</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <h4>Creatine</h4>
+                    <div class="product-img">MB Tub</div>
+                    <p class="price">₹4,999/-</p> <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
